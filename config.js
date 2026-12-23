@@ -15,9 +15,9 @@ module.exports = {
   // ─────────────────────────────────────────
   // 🤖 BOT INFO
   // ─────────────────────────────────────────
-  botName    : process.env.BOT_NAME    || 'SiriusBot',
+  botName    : process.env.BOT_NAME    || 'BrunnoBot',
   botVersion : process.env.BOT_VERSION || '1.0.0',
-  footer     : process.env.BOT_FOOTER  || 'SiriusBot',
+  footer     : process.env.BOT_FOOTER  || 'BrunnoBot',
 
   // ─────────────────────────────────────────
   // ⚙️ PREFIJO (🔥 AQUÍ CONTROLAS TODO)
